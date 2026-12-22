@@ -1,6 +1,6 @@
 <h1>[bhc] Bruno Henrique Collovini</h1>
 
-**IT infrastructure support** · Coventry, UK
+**IT infrastructure support** · Coventry, UK<br>
 Sysadmin, security, telecom and data centre work in Brazil and the UK.
 
 [![blog](https://img.shields.io/badge/blog-brunohenrique.collovini.com.br-0E1A24?style=flat-square)](https://brunohenrique.collovini.com.br)
