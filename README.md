@@ -13,15 +13,23 @@ Sysadmin, security, telecom and data centre work in Brazil and the UK.
 
 - Linux (CompTIA Linux+) and Windows Server
 - PowerShell automation: printer and asset audit scripts
-- Networking, virtualisation, monitoring and backups
+- Networking, virtualisation, monitoring and backups: KVM, Zabbix, RANCID, OpenSupports
 
 ### Writing
 
+**From real environments**
+
+- [From end-of-life servers to 32 virtual machines on KVM](https://brunohenrique.collovini.com.br/virtual-machines-kvm.html)
+- [Monitoring a whole warehouse with Zabbix](https://brunohenrique.collovini.com.br/network-monitoring-zabbix.html)
+- [459 tickets later: a help desk on OpenSupports](https://brunohenrique.collovini.com.br/it-ticketing-opensupports.html)
+- [Backing up warehouse switches with RANCID](https://brunohenrique.collovini.com.br/switch-config-backup-rancid.html)
+- [Multimedia kiosk broadcast with Linux](https://brunohenrique.collovini.com.br/kiosk.html) · [scripts](https://github.com/BuickSk/linux-kiosk-broadcast)
+
+**And a few others**
+
 - [The Commandments of Friday](https://brunohenrique.collovini.com.br/friday.html)
-- [Full driving licence in the UK](https://brunohenrique.collovini.com.br/driverlicense.html)
-- [Two years disputing a gas bill](https://brunohenrique.collovini.com.br/gas-bill.html)
 - [In the press: 14 clippings, 1992–2004](https://brunohenrique.collovini.com.br/press.html)
-- [All articles](https://brunohenrique.collovini.com.br) · [RSS](https://brunohenrique.collovini.com.br/feed.xml)
+- [All articles](https://brunohenrique.collovini.com.br/#posts) · [RSS](https://brunohenrique.collovini.com.br/feed.xml)
 
 ### Contact
 
